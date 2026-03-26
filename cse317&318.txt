@@ -1,0 +1,28 @@
+
+
+https://drive.google.com/drive/mobile/folders/17kpf0C4f97fkNoZb-RctwPqoMAx3P2L_?usp=sharing
+
+Dear Students,
+
+Please revise all topics covered in class for the upcoming Mid Term. Pay main attention to the following areas:
+
+- Types of networks and communication methods (wired, wireless, unicast, multicast, broadcast)
+- How data is shared across different network models (client-server, peer-to-peer, hybrid)
+- Network security and the need for secure communication (cryptography, encryption)
+- How data travels across a network and what factors affect routing (bandwidth, latency, congestion, throughput)
+- Transport protocols and when each is used (TCP, UDP)
+- The OSI model and the role of its seven layers (must)
+- IP addressing and how devices are identified on a network (IP, MAC, gateway, subnetting)
+
+Try to understand the concepts clearly and can explain them with real-life examples. You do not need to study anything that I didn't cover in class. Use the resources drive.
+
+Question pattern will be answer any 6 out of 7 (each carries 5 marks).
+
+Best of luck.
+
+github
+@jacksparrowsavvy
+
+heye3775
+jahangir_182
+
